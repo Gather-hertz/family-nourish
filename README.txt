@@ -1,0 +1,1 @@
+Review edition. Open index.html for local preview. Serve directory over HTTPS (or localhost) for service worker and PWA installation. All recipes sourced from reconstructed December 18 review booklet; photos provisional, FN-14 missing. Not cleared for cooking. Review notes and favorites stored locally when browser permits.
